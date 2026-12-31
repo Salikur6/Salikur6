@@ -1,6 +1,6 @@
 <div align="center">
 
-![Salikur Islam, frontend developer · 60 public repositories by primary language as of 31 Dec 2026 · JavaScript 30, HTML 25, TypeScript 2, CSS 2, unclassified 1](./profile-stats.svg)
+![Salikur Islam, frontend developer · 60 public repositories by primary language. JavaScript 29, HTML 25, CSS 2, TypeScript 2, Unclassified 2](./profile-stats.svg)
 
 ![React](https://img.shields.io/badge/React-11263C?style=for-the-badge&logo=react) ![Next.js](https://img.shields.io/badge/Next.js-11263C?style=for-the-badge&logo=nextdotjs) ![TypeScript](https://img.shields.io/badge/TypeScript-11263C?style=for-the-badge&logo=typescript&logoColor=62CFFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-11263C?style=for-the-badge&logo=tailwindcss)
 
