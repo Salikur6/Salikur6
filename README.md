@@ -6,9 +6,9 @@
 
 </div>
 
-Hi, I’m Salikur, a UK-based developer. I build web apps with **React, Next.js and TypeScript**. I like working on the details that make an app useful, like keeping workout totals up to date as exercises change or showing a customer which orders they’ve paid for.
+Hi, I’m **Salikur Islam**, a frontend developer based in the UK. I build web apps with **React, Next.js and TypeScript**. I like working on the details that make an app useful, like keeping workout totals up to date as exercises change or showing a customer which orders they’ve paid for.
 
-[Portfolio](https://salikur-portfolio.netlify.app/) · [All repositories](https://github.com/Salikur6?tab=repositories) · [GitHub activity](https://github.com/Salikur6#year-list-container)
+[Portfolio](https://salikur-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/salikur-islam/) · [All repositories](https://github.com/Salikur6?tab=repositories) · [GitHub activity](https://github.com/Salikur6#year-list-container)
 
 ## Selected projects
 
@@ -23,7 +23,8 @@ Hi, I’m Salikur, a UK-based developer. I build web apps with **React, Next.js 
 
 ## Inside the projects
 
-- **[DevStack demo](https://devstack-b14a5.netlify.app/)** — Try adding the same tool twice to see how the app handles duplicate selections.
+- **[FitLog demo](https://fitlog-a6b14.netlify.app/)** — Build a daily workout, then see [how the planner works](https://salikur-portfolio.netlify.app/projects/fitlog/).
+- **[DevStack demo](https://devstack-b14a5.netlify.app/)** — Try adding the same tool twice, then [read about the selection logic](https://salikur-portfolio.netlify.app/projects/devstack/).
 - **[Doctors Portal routes](https://github.com/Salikur6/doctors-portal-client/blob/HEAD/src/App.js)** — See how the app separates public pages, patient appointments and admin screens.
 - **[WarmPaws layout](https://github.com/Salikur6/WarmPaws-Pet-Care-in-Winter-B12A9/blob/HEAD/src/App.jsx)** — See how the navigation and footer stay in place as the page changes.
 
